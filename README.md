@@ -4,8 +4,6 @@ language:
 license: apache-2.0
 datasets:
 - allenai/olmOCR-mix-0225
-base_model:
-- Qwen/Qwen2.5-VL-7B-Instruct
 library_name: transformers
 ---
 
